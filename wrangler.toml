@@ -1,0 +1,12 @@
+name = "jmail-worker"
+main = "src/index.ts"
+compatibility_date = "2024-11-27"
+
+[vars]
+MAIL_DOMAIN = "jmail.uk"
+ADMIN_KEY = "change-this-secret-admin-key"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "jmail_db"
+database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
