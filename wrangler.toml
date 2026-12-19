@@ -9,4 +9,4 @@ ADMIN_KEY = "change-this-secret-admin-key"
 [[d1_databases]]
 binding = "DB"
 database_name = "jmail_db"
-database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+database_id = "33b6e1c0-30be-4239-9ef6-0872b8a38be2"
