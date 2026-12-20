@@ -1,10 +1,9 @@
-name = "jmail-worker"
+name = "jmail-backend"
 main = "src/index.ts"
 compatibility_date = "2024-11-27"
 
 [vars]
-MAIL_DOMAIN = "jmail.uk"
-ADMIN_KEY = "change-this-secret-admin-key"
+MAIL_DOMAIN = "jmail.com"
 
 [[d1_databases]]
 binding = "DB"
